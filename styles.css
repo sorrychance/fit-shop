@@ -811,6 +811,17 @@ figcaption {
   }
 }
 
+@media (max-width: 54rem) and (scripting: enabled) {
+  /* Reserve the mobile header height while the deferred menu script loads. */
+  html:not(.js) .primary-nav {
+    display: none;
+  }
+
+  html:not(.js) .site-header {
+    position: sticky;
+  }
+}
+
 @media (max-width: 43rem) {
   .service-grid,
   .equipment-layout,

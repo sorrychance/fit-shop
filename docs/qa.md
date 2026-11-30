@@ -17,6 +17,7 @@ The pre-deployment gate passed on November 30, 2026. The review used Wrangler Pa
 - Ten distinct in-page links resolve at every width. Both responsive WebP images decode and have descriptive alternative text. The large hero source loads at 1920 px and the smaller source at the other tested widths.
 - Keyboard checks covered the visible skip link and focus transfer to main content, menu toggling with Enter, Escape with focus restoration, and menu collapse after following a link. Expanded-menu scans also passed at 320, 390, and 768 px. The final closed-page scans each passed 28 automated checks.
 - Initial QA caught a duplicate equipment field ID and two wordmark labels that omitted visible text. The final scans confirmed both corrections.
+- The first hosted mobile run found a header shift while the menu script loaded. With the script response held, the top of the main content moved from 162 to 69 px. After the CSS correction it stayed at 69 px through script loading. Navigation and direct contact links remained available in a JavaScript-disabled browser.
 - Full-page desktop and mobile captures were visually reviewed for spacing, text wrapping, hierarchy, imagery, and form layout.
 
 ## Contact
