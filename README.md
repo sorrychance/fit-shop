@@ -12,6 +12,8 @@ python3 -m http.server 8000
 
 Then open [http://localhost:8000](http://localhost:8000). The site has no build step or runtime dependencies and can be deployed as static assets on Cloudflare Pages.
 
+The Pages middleware redirects `www.fitshoprepair.com` requests to the apex domain while leaving `fit-shop.pages.dev` available for previews and backup.
+
 ## Service requests
 
 The form validates the required fields in the browser and opens a prefilled email addressed to `fitshoprepair@gmail.com`. It does not submit data to a server. A hosted form endpoint or a Cloudflare Worker can be added later if direct web submissions are needed.
