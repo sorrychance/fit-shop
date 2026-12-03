@@ -38,6 +38,13 @@ const form = document.querySelector('#service-form');
 const formStatus = document.querySelector('#form-status');
 
 if (form) {
+  const serviceField = form.elements.namedItem('service-type');
+  for (const link of document.querySelectorAll('a[data-service]')) {
+    link.addEventListener('click', () => {
+      serviceField.value = link.dataset.service;
+    });
+  }
+
   const requiredDetails = ['name', 'message'].map((name) => form.elements.namedItem(name));
   for (const field of requiredDetails) {
     field.addEventListener('input', () => field.setCustomValidity(''));
@@ -55,12 +62,17 @@ if (form) {
     const data = new FormData(form);
     const value = (name) => String(data.get(name) ?? '').trim();
     const subject = `Fit Shop service request — ${value('name')}`;
+    const details = [
+      ['Name', value('name')],
+      ['Email', value('email')],
+      ['Phone', value('phone')],
+      ['City or ZIP code', value('city')],
+      ['Service', value('service-type')],
+      ['Equipment', value('equipment')],
+      ['Manufacturer and model', value('model')]
+    ];
     const body = [
-      `Name: ${value('name')}`,
-      `Phone: ${value('phone') || 'Not provided'}`,
-      `Email: ${value('email')}`,
-      `Equipment: ${value('equipment') || 'Not selected'}`,
-      `Service: ${value('service-type') || 'Not selected'}`,
+      ...details.filter(([, text]) => text).map(([label, text]) => `${label}: ${text}`),
       '',
       'Details:',
       value('message')
