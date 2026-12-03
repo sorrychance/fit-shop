@@ -1,26 +1,20 @@
 # Fit Shop
 
-Static website for Fit Shop, a family-owned fitness equipment repair and maintenance business serving Greater Houston.
+Static website for Greater Houston fitness equipment repair and maintenance. The live V1 design is the visual foundation for incremental work. Review the [V1.1 development checkpoint](docs/development-checkpoint.md) for the baseline, brand assets, QA, and preview workflow.
 
-## Preview locally
+## Local preview
 
-From this directory, run any static file server. For example:
+Run `python3 -m http.server 8000 --bind 127.0.0.1` from the repository root and open [127.0.0.1:8000](http://127.0.0.1:8000/). The site has no build step or runtime dependencies. Use `wrangler pages dev .` to test Pages middleware.
 
-```sh
-python3 -m http.server 8000
-```
+The service form opens a prefilled email for the visitor to review and send. It stores no submissions. During QA, intercept the handoff or inspect the draft with sample data and leave the message unsent.
 
-Then open [http://localhost:8000](http://localhost:8000). The site has no build step or runtime dependencies and can be deployed as static assets on Cloudflare Pages.
+## Content and assets
 
-The Pages middleware redirects `www.fitshoprepair.com` requests to the apex domain while leaving `fit-shop.pages.dev` available for previews and backup.
+- `index.html` contains the V1 page content, contact form, metadata, and business structured data.
+- `styles.css` retains the V1 layout, typography, and photo placement. `assets/` contains the optimized original photography, licensed fonts, and web-ready logo variants.
+- `fit-shop-logo.png` is the original supplied artwork. Keep it byte-for-byte intact.
+- For future public pages, update the sitemap, canonical metadata, and Pages route allowlist. Keep source artwork, internal docs, and repository files outside that allowlist.
 
-## Service requests
+## Review and deployment
 
-The form validates the required fields in the browser and opens a prefilled email addressed to `fitshoprepair@gmail.com`. It does not submit data to a server. A hosted form endpoint or a Cloudflare Worker can be added later if direct web submissions are needed.
-
-## Before launch
-
-- Replace the temporary stock fitness imagery in `styles.css` with Fit Shop's own approved photos when available.
-- Confirm the exact service-area cities, availability, and whether any equipment brands or models should be listed.
-- Add a privacy notice if the service request flow is changed to collect information through a hosted backend.
-- Confirm the domain and business contact details before publishing.
+Push owner-review updates only to `revision/v1.1`. Cloudflare Pages serves the dedicated branch preview with a `noindex` header. Production changes require separate authorization. V2 research and QA remain on `revision/v2`.

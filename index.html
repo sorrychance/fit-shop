@@ -9,14 +9,18 @@
   <meta property="og:title" content="Fit Shop | Fitness Equipment Repair in Greater Houston">
   <meta property="og:description" content="Dependable fitness equipment repair and preventative maintenance for homes and facilities across Greater Houston.">
   <meta property="og:url" content="https://fitshoprepair.com/">
-  <meta property="og:image" content="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&amp;fit=crop&amp;w=1200&amp;h=630&amp;q=80">
+  <meta property="og:image" content="https://fitshoprepair.com/assets/fit-shop-social.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Fit Shop Fitness Equipment Repair logo">
   <meta name="twitter:card" content="summary_large_image">
   <title>Fit Shop | Fitness Equipment Repair in Greater Houston</title>
   <link rel="canonical" href="https://fitshoprepair.com/">
-  <link rel="preconnect" href="https://images.unsplash.com">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="/assets/favicon.ico" sizes="any">
+  <link rel="icon" href="/assets/favicon.png" type="image/png" sizes="48x48">
+  <link rel="preload" href="/assets/fonts/barlow-condensed-800.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/hero-mobile.avif" as="image" media="(max-width: 700px)">
+  <link rel="preload" href="/assets/hero.avif" as="image" media="(width > 700px)">
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
   {
@@ -34,12 +38,12 @@
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <div class="utility-bar">
+  <div class="utility-bar" role="region" aria-label="Quick contact">
     <div class="container utility-inner"><span>Family-owned. Houston-focused.</span><a href="tel:+18328038130"><span class="status-dot" aria-hidden="true"></span> Call <strong>832-803-8130</strong></a></div>
   </div>
   <header class="site-header" id="top">
     <div class="container header-inner">
-      <a class="brand" href="#top" aria-label="Fit Shop home"><span class="brand-mark" aria-hidden="true">F<span>/</span>S</span><span class="brand-name">FIT<span>SHOP</span><small>EQUIPMENT SERVICE</small></span></a>
+      <a class="brand" href="#top" aria-label="Fit Shop Fitness Equipment Repair, home"><img src="/assets/fit-shop-header-white.webp" width="512" height="120" alt=""></a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation"><span></span><span></span></button>
       <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
         <a href="#services">Services</a><a href="#commercial">Commercial</a><a href="#residential">Residential</a><a href="#about">About</a><a href="#service-area">Service area</a>
@@ -47,7 +51,7 @@
       </nav>
     </div>
   </header>
-  <main id="main">
+  <main id="main" tabindex="-1">
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-image" role="img" aria-label="Modern strength training equipment in a dark industrial gym"></div>
       <div class="hero-shade"></div>
@@ -88,15 +92,15 @@
 
     <section class="service-area" id="service-area"><div class="area-pattern" aria-hidden="true"></div><div class="container area-inner"><div><p class="eyebrow light"><span></span> Locally serving Texas</p><h2>HOUSTON IS<br><em>HOME BASE.</em></h2><p>Service throughout Greater Houston and surrounding areas. Contact us with your location and equipment details to get started.</p><a class="button button-outline" href="#contact">Check your service area <span aria-hidden="true">↗</span></a></div><div class="area-list"><span>GREATER HOUSTON</span><span>AND SURROUNDING AREAS</span><div class="area-line"></div><small>Not sure if you’re in range?<br>Give us a call and ask.</small><a href="tel:+18328038130">832-803-8130 <span aria-hidden="true">↗</span></a></div></div></section>
 
-    <section class="contact section-pad" id="contact"><div class="container contact-grid"><div class="contact-heading"><p class="eyebrow"><span></span> Start a service request</p><h2>LET’S GET<br>IT <em>RUNNING.</em></h2><p>Share a few details about the equipment and what’s going on. We’ll help you take the next step.</p><div class="contact-methods"><a href="tel:+18328038130"><span class="method-icon" aria-hidden="true">↗</span><span><small>CALL FIT SHOP</small><strong>832-803-8130</strong></span></a><a href="mailto:fitshoprepair@gmail.com"><span class="method-icon" aria-hidden="true">@</span><span><small>EMAIL US</small><strong>fitshoprepair@gmail.com</strong></span></a></div></div><form class="request-form" id="service-form">
+    <section class="contact section-pad" id="contact"><div class="container contact-grid"><div class="contact-heading"><p class="eyebrow"><span></span> Start a service request</p><h2>LET’S GET<br>IT <em>RUNNING.</em></h2><p>Share a few details about the equipment and what’s going on. We’ll help you take the next step.</p><div class="contact-methods"><a href="tel:+18328038130"><span class="method-icon" aria-hidden="true">↗</span><span><small>CALL FIT SHOP</small><strong>832-803-8130</strong></span></a><a href="mailto:fitshoprepair@gmail.com"><span class="method-icon" aria-hidden="true">@</span><span><small>EMAIL US</small><strong>fitshoprepair@gmail.com</strong></span></a></div></div><form class="request-form" id="service-form" method="post" aria-describedby="form-note">
       <div class="form-top"><span>01</span><strong>SERVICE REQUEST</strong><span>FIT SHOP / HOUSTON, TX</span></div>
       <div class="form-row"><label for="name">Your name <span>*</span><input id="name" name="name" autocomplete="name" required></label><label for="phone">Phone number<input id="phone" name="phone" type="tel" autocomplete="tel"></label></div>
       <label for="email">Email address <span>*</span><input id="email" name="email" type="email" autocomplete="email" required></label>
       <div class="form-row"><label for="equipment">Equipment type<select id="equipment" name="equipment"><option value="">Select equipment</option><option>Treadmill</option><option>Elliptical</option><option>Exercise bike</option><option>Rower</option><option>Strength equipment</option><option>Other / multiple machines</option></select></label><label for="service-type">Service needed<select id="service-type" name="service-type"><option value="">Select service</option><option>Repair</option><option>Preventative maintenance</option><option>Not sure yet</option></select></label></div>
       <label for="message">What’s happening? <span>*</span><textarea id="message" name="message" rows="4" placeholder="Tell us what equipment you have and what it’s doing…" required></textarea></label>
-      <button class="button button-red form-submit" type="submit">Prepare service request <span aria-hidden="true">↗</span></button><p class="form-note" id="form-note">This opens your email app with your request ready to send.</p>
-    </form></div></section>
+      <button class="button button-red form-submit" type="submit">Prepare service request <span aria-hidden="true">↗</span></button><p class="form-note" id="form-note">This opens your email app with your request ready to send.</p><p class="form-note" id="form-status" role="status"></p>
+    </form><noscript><p>Call or email Fit Shop to request service.</p></noscript></div></section>
   </main>
-  <footer class="site-footer"><div class="container footer-main"><a class="brand footer-brand" href="#top" aria-label="Fit Shop, back to top"><span class="brand-mark" aria-hidden="true">F<span>/</span>S</span><span class="brand-name">FIT<span>SHOP</span><small>EQUIPMENT SERVICE</small></span></a><p>Fitness equipment repair<br>and maintenance in Greater Houston.</p><div class="footer-contact"><a href="tel:+18328038130">832-803-8130</a><a href="mailto:fitshoprepair@gmail.com">fitshoprepair@gmail.com</a></div><a class="footer-top" href="#top">BACK TO TOP ↑</a></div><div class="container footer-bottom"><span>© <span id="year"></span> Fit Shop. All rights reserved.</span><span>Family-owned. Houston-focused.</span><a href="https://fitshoprepair.com/">FITSHOPREPAIR.COM</a></div></footer>
+  <footer class="site-footer"><div class="container footer-main"><a class="brand footer-brand" href="#top" aria-label="Fit Shop Fitness Equipment Repair, back to top"><img src="/assets/fit-shop-footer-white.webp" width="435" height="228" alt=""></a><p>Fitness equipment repair<br>and maintenance in Greater Houston.</p><div class="footer-contact"><a href="tel:+18328038130">832-803-8130</a><a href="mailto:fitshoprepair@gmail.com">fitshoprepair@gmail.com</a></div><a class="footer-top" href="#top">BACK TO TOP ↑</a></div><div class="container footer-bottom"><span>© <span id="year">2026</span> Fit Shop. All rights reserved.</span><span>Family-owned. Houston-focused.</span><a href="https://fitshoprepair.com/">FITSHOPREPAIR.COM</a></div></footer>
 </body>
 </html>
