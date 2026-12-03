@@ -2,6 +2,7 @@ const publicFiles = new Set([
   '/',
   '/index.html',
   '/styles.css',
+  '/styles-34d3f7de8e8e.css',
   '/script.js',
   '/robots.txt',
   '/sitemap.xml',

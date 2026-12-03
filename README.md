@@ -11,7 +11,7 @@ The service form opens a prefilled email for the visitor to review and send. It 
 ## Content and assets
 
 - `index.html` contains the homepage content, contact form, metadata, and business structured data.
-- `styles.css` retains the V1 layout, typography, and photo placement. `assets/` contains the optimized original photography, licensed fonts, and web-ready logo variants.
+- The content-hashed stylesheet linked from `index.html` retains the V1 layout, typography, and photo placement. `assets/` contains the optimized original photography, licensed fonts, and web-ready logo variants.
 - `fit-shop-logo.png` is the original supplied artwork. Keep it byte-for-byte intact.
 - For future public pages, update the sitemap, canonical metadata, and Pages route allowlist. Keep source artwork, internal docs, and repository files outside that allowlist.
 
