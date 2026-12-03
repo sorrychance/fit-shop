@@ -46,3 +46,5 @@ The contact form rejected blank, whitespace-only, and malformed input. Valid sam
 | V1.1 local Pages, desktop | 100 | 100 | 100 | 100 | 0.68 s | 0.000 | 0 ms |
 
 These single Lighthouse runs used the live V1 apex and a local Pages runtime for V1.1, so the timings include environment differences. Browser reports, source screenshots and paired comparisons are in `~/fit-shop-qa/v1.1-checkpoint/`. The production reference captures are in `~/fit-shop-qa/baseline/`.
+
+Hosted verification found brief overflow at the desktop breakpoint before the display font loaded with scripting disabled. The follow-up keeps three service cards in their original layout and allows their contents to fit from 701 to 750 px. A font-blocked browser test passed nine widths with scripting enabled and disabled.

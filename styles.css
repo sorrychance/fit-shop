@@ -71,3 +71,9 @@
   min-height: 24px;
   width: fit-content;
 }
+
+@media (700px < width <= 750px) {
+  .service-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .service-card { padding-inline: 22px; }
+  .service-card h3 { overflow-wrap: anywhere; }
+}
