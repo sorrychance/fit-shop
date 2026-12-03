@@ -46,7 +46,7 @@ export async function onRequest(context) {
     return new HTMLRewriter()
       .on('meta[property="og:image"]', {
         element(tag) {
-          tag.setAttribute('content', new URL('/assets/fit-shop-social.jpg', url.origin).href);
+          tag.setAttribute('content', new URL('/assets/fit-shop-original-social.jpg', url.origin).href);
         },
       })
       .transform(secured);
